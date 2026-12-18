@@ -73,6 +73,12 @@ title: LiDAR Data Import Guide
   </div>
   <div class="card-desc">XGRIDS Handheld LiDAR</div>
 </a>
+<a class="device-card" href="/guide/en/LIDAR-DATA-IMPORT/FJDYNAMICS">
+  <div class="card-logo">
+    <img src="/img/logo/FJD.webp" alt="FJD">
+  </div>
+  <div class="card-desc">FJDYNAMICS Handheld LiDAR</div>
+</a>
 </div>
 
 

@@ -73,6 +73,12 @@ title: 激光雷达数据导入
   </div>
   <div class="card-desc">其域手持激光雷达</div>
 </a>
+<a class="device-card" href="/guide/zh-Hans/LIDAR-DATA-IMPORT/FJDYNAMICS">
+  <div class="card-logo">
+    <img src="/img/logo/FJD.webp" alt="FJD">
+  </div>
+  <div class="card-desc">丰疆智能手持激光雷达</div>
+</a>
 </div>
 
 
