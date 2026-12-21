@@ -136,11 +136,11 @@ Locate the `sfm_pos` folder in the processing output directory and select the PO
 
 Set attitude angles and column mappings as shown below during POS import.
 
-![](/img/en-img/feimaexternalpos3.png)
+![](/img/en-img/feimabuiltinpos3.png)
 
 The coordinate system must match the one used in the point cloud processing project.
 
-![](/img/en-img/feimaexternalcrs.png)
+![](/img/en-img/feimabuiltincrs.png)
 
 ---
 
